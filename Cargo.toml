@@ -1,0 +1,21 @@
+[package]
+name = "taskflow-cli"
+version = "0.1.0"
+edition = "2021"
+authors = ["Student"]
+description = "A simple TODO/task manager command-line application"
+readme = "README.md"
+
+[dependencies]
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+clap = { version = "4.4", features = ["derive"] }
+colored = "2.1"
+
+[[bin]]
+name = "taskflow"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+lto = true
